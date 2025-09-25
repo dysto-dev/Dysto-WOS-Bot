@@ -1,0 +1,21 @@
+# Sensitive files
+bot_token.txt
+.env
+
+# virtual env
+bot_venv/
+venv/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# IDE/editor
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# logs
+*.log
