@@ -1,0 +1,7 @@
+2025-09-26 02:16:32,991 - alliance_control - INFO - Monitor and queue processor started successfully
+2025-09-26 02:23:36,239 - alliance_control - INFO - IDN Alliance Control started at 2025-09-26 02:23:36
+2025-09-26 02:24:03,130 - alliance_control - INFO - IDN Alliance Control completed at 2025-09-26 02:24:01
+2025-09-26 02:24:03,130 - alliance_control - INFO - IDN Alliance Total Duration: 0:00:24.935729
+2025-09-26 02:29:44,349 - alliance_control - INFO - Monitor and queue processor started successfully
+2025-09-26 02:41:38,194 - alliance_control - INFO - Monitor and queue processor started successfully
+2025-09-26 02:42:34,924 - alliance_control - INFO - Monitor and queue processor started successfully

@@ -1,0 +1,309 @@
+
+==================================================
+Date: 2025-03-09 14:23:17
+Administrator: sleepyheadninja (ID: 315321312623067138)
+Alliance: IDN (ID: 1)
+FIDs to Process: 139042089,172495679,138780200,141336039,140549410,138960676,142319456,139206879,144830609,140877119,154083320,140504052,145095461,141909353,164526855,148784993,139992774,139255395,138631490
+Total Members to Process: 19
+--------------------------------------------------
+
+API Response for FID 139042089:
+Status Code: 200
+API Response Data: {'code': 0, 'data': {'fid': 139042089, 'nickname': 'Hunting\xa0Trap\xa03', 'kid': 989, 'stove_lv': 55, 'stove_lv_content': 'https://gof-formal-avatar.akamaized.net/img/icon/stove_lv_5.png', 'avatar_image': 'https://gof-formal-avatar.akamaized.net/avatar-dev/2023/07/17/1023.png', 'total_recharge_amount': 0}, 'msg': 'success', 'err_code': ''}
+
+API Response for FID 172495679:
+Status Code: 200
+API Response Data: {'code': 0, 'data': {'fid': 172495679, 'nickname': 'Transfer\xa0Pass', 'kid': 989, 'stove_lv': 36, 'stove_lv_content': 'https://gof-formal-avatar.akamaized.net/img/icon/stove_lv_1.png', 'avatar_image': 'https://gof-formal-avatar.akamaized.net/avatar-dev/2023/07/17/1019.png', 'total_recharge_amount': 0}, 'msg': 'success', 'err_code': ''}
+
+API Response for FID 138780200:
+Status Code: 200
+API Response Data: {'code': 0, 'data': {'fid': 138780200, 'nickname': '༺ད۞\xa0RIN\xa0۞ཌ༻', 'kid': 989, 'stove_lv': 59, 'stove_lv_content': 'https://gof-formal-avatar.akamaized.net/img/icon/stove_lv_5.png', 'avatar_image': 'https://gof-formal-avatar.akamaized.net/avatar/2025/03/08/5lwn5X_1741453184.png', 'total_recharge_amount': 0}, 'msg': 'success', 'err_code': ''}
+
+API Response for FID 141336039:
+Status Code: 200
+API Response Data: {'code': 0, 'data': {'fid': 141336039, 'nickname': 'Alliance\xa0HQ', 'kid': 989, 'stove_lv': 55, 'stove_lv_content': 'https://gof-formal-avatar.akamaized.net/img/icon/stove_lv_5.png', 'avatar_image': 'https://gof-formal-avatar.akamaized.net/avatar/2025/03/09/ZwXlNQ_1741495032.png', 'total_recharge_amount': 0}, 'msg': 'success', 'err_code': ''}
+
+API Response for FID 140549410:
+Status Code: 200
+API Response Data: {'code': 0, 'data': {'fid': 140549410, 'nickname': 'Lanica', 'kid': 989, 'stove_lv': 55, 'stove_lv_content': 'https://gof-formal-avatar.akamaized.net/img/icon/stove_lv_5.png', 'avatar_image': 'https://gof-formal-avatar.akamaized.net/avatar/2025/03/08/y6kL1W_1741421530.png', 'total_recharge_amount': 0}, 'msg': 'success', 'err_code': ''}
+
+API Response for FID 138960676:
+Status Code: 200
+API Response Data: {'code': 0, 'data': {'fid': 138960676, 'nickname': 'Qin\xa0Shi\xa0Huang', 'kid': 989, 'stove_lv': 55, 'stove_lv_content': 'https://gof-formal-avatar.akamaized.net/img/icon/stove_lv_5.png', 'avatar_image': 'https://gof-formal-avatar.akamaized.net/avatar/2025/02/06/RMKL2R_1738838903.png', 'total_recharge_amount': 0}, 'msg': 'success', 'err_code': ''}
+
+API Response for FID 142319456:
+Status Code: 200
+API Response Data: {'code': 0, 'data': {'fid': 142319456, 'nickname': 'Miaa', 'kid': 989, 'stove_lv': 55, 'stove_lv_content': 'https://gof-formal-avatar.akamaized.net/img/icon/stove_lv_5.png', 'avatar_image': 'https://gof-formal-avatar.akamaized.net/avatar/2025/02/16/X7XkDv_1739715196.png', 'total_recharge_amount': 0}, 'msg': 'success', 'err_code': ''}
+
+API Response for FID 139206879:
+Status Code: 200
+API Response Data: {'code': 0, 'data': {'fid': 139206879, 'nickname': 'Urek\xa0Mazino', 'kid': 989, 'stove_lv': 53, 'stove_lv_content': 'https://gof-formal-avatar.akamaized.net/img/icon/stove_lv_4.png', 'avatar_image': 'https://gof-formal-avatar.akamaized.net/avatar/2024/08/15/qVpnE0_1723750732.png', 'total_recharge_amount': 0}, 'msg': 'success', 'err_code': ''}
+
+API Response for FID 144830609:
+Status Code: 200
+API Response Data: {'code': 0, 'data': {'fid': 144830609, 'nickname': 'JackWoltz', 'kid': 989, 'stove_lv': 51, 'stove_lv_content': 'https://gof-formal-avatar.akamaized.net/img/icon/stove_lv_4.png', 'avatar_image': 'https://gof-formal-avatar.akamaized.net/avatar/2024/11/22/pR14QN_1732310809.png', 'total_recharge_amount': 0}, 'msg': 'success', 'err_code': ''}
+
+API Response for FID 140877119:
+Status Code: 200
+API Response Data: {'code': 0, 'data': {'fid': 140877119, 'nickname': 'FIESTAH', 'kid': 989, 'stove_lv': 55, 'stove_lv_content': 'https://gof-formal-avatar.akamaized.net/img/icon/stove_lv_5.png', 'avatar_image': 'https://gof-formal-avatar.akamaized.net/avatar/2025/02/08/2gJLn1_1739005662.png', 'total_recharge_amount': 0}, 'msg': 'success', 'err_code': ''}
+
+API Response for FID 154083320:
+Status Code: 200
+API Response Data: {'code': 0, 'data': {'fid': 154083320, 'nickname': 'VGZD', 'kid': 989, 'stove_lv': 55, 'stove_lv_content': 'https://gof-formal-avatar.akamaized.net/img/icon/stove_lv_5.png', 'avatar_image': 'https://gof-formal-avatar.akamaized.net/avatar-dev/2023/07/17/1014.png', 'total_recharge_amount': 0}, 'msg': 'success', 'err_code': ''}
+
+API Response for FID 140504052:
+Status Code: 200
+API Response Data: {'code': 0, 'data': {'fid': 140504052, 'nickname': '◦༄\xa0BraveMvck\xa0◦༄', 'kid': 989, 'stove_lv': 60, 'stove_lv_content': 'https://gof-formal-avatar.akamaized.net/img/icon/stove_lv_6.png', 'avatar_image': 'https://gof-formal-avatar.akamaized.net/avatar/2024/10/03/kwK40X_1727965443.png', 'total_recharge_amount': 0}, 'msg': 'success', 'err_code': ''}
+
+API Response for FID 145095461:
+Status Code: 200
+API Response Data: {'code': 0, 'data': {'fid': 145095461, 'nickname': 'June;', 'kid': 999, 'stove_lv': 55, 'stove_lv_content': 'https://gof-formal-avatar.akamaized.net/img/icon/stove_lv_5.png', 'avatar_image': 'https://gof-formal-avatar.akamaized.net/avatar/2025/02/25/lvnJ41_1740508637.png', 'total_recharge_amount': 0}, 'msg': 'success', 'err_code': ''}
+
+API Response for FID 141909353:
+Status Code: 200
+API Response Data: {'code': 0, 'data': {'fid': 141909353, 'nickname': 'Noona', 'kid': 1066, 'stove_lv': 55, 'stove_lv_content': 'https://gof-formal-avatar.akamaized.net/img/icon/stove_lv_5.png', 'avatar_image': 'https://gof-formal-avatar.akamaized.net/avatar/2025/02/22/wEgoxg_1740258234.png', 'total_recharge_amount': 0}, 'msg': 'success', 'err_code': ''}
+
+API Response for FID 164526855:
+Status Code: 200
+API Response Data: {'code': 0, 'data': {'fid': 164526855, 'nickname': 'MERUCHAN', 'kid': 989, 'stove_lv': 34, 'stove_lv_content': 30, 'avatar_image': 'https://gof-formal-avatar.akamaized.net/avatar/2025/03/08/mMy6xr_1741420459.png', 'total_recharge_amount': 0}, 'msg': 'success', 'err_code': ''}
+
+API Response for FID 148784993:
+Status Code: 200
+API Response Data: {'code': 0, 'data': {'fid': 148784993, 'nickname': 'ウィノナ\xa0x\xa0ʀɴ', 'kid': 945, 'stove_lv': 53, 'stove_lv_content': 'https://gof-formal-avatar.akamaized.net/img/icon/stove_lv_4.png', 'avatar_image': 'https://gof-formal-avatar.akamaized.net/avatar/2025/03/03/3jMKjR_1741023018.png', 'total_recharge_amount': 0}, 'msg': 'success', 'err_code': ''}
+
+API Response for FID 139992774:
+Status Code: 200
+API Response Data: {'code': 0, 'data': {'fid': 139992774, 'nickname': "Nay'D", 'kid': 957, 'stove_lv': 64, 'stove_lv_content': 'https://gof-formal-avatar.akamaized.net/img/icon/stove_lv_6.png', 'avatar_image': 'https://gof-formal-avatar.akamaized.net/avatar/2024/10/17/m20qrn_1729183163.png', 'total_recharge_amount': 0}, 'msg': 'success', 'err_code': ''}
+
+API Response for FID 139255395:
+Status Code: 200
+API Response Data: {'code': 0, 'data': {'fid': 139255395, 'nickname': 'Fenrir', 'kid': 957, 'stove_lv': 60, 'stove_lv_content': 'https://gof-formal-avatar.akamaized.net/img/icon/stove_lv_6.png', 'avatar_image': 'https://gof-formal-avatar.akamaized.net/avatar/2025/01/12/YQY6wM_1736699356.png', 'total_recharge_amount': 0}, 'msg': 'success', 'err_code': ''}
+
+API Response for FID 138631490:
+Status Code: 200
+API Response Data: {'code': 0, 'data': {'fid': 138631490, 'nickname': 'ara', 'kid': 957, 'stove_lv': 53, 'stove_lv_content': 'https://gof-formal-avatar.akamaized.net/img/icon/stove_lv_4.png', 'avatar_image': 'https://gof-formal-avatar.akamaized.net/avatar/2025/03/08/kwMZ7r_1741448528.png', 'total_recharge_amount': 0}, 'msg': 'success', 'err_code': ''}
+
+Final Results:
+Successfully Added: 19
+Failed: 0
+Already Exists: 0
+==================================================
+
+==================================================
+Date: 2025-03-09 14:32:36
+Administrator: sleepyheadninja (ID: 315321312623067138)
+Alliance: IDN (ID: 1)
+FIDs to Process: 170240854,139353474,141778247,397288507
+Total Members to Process: 4
+--------------------------------------------------
+
+API Response for FID 170240854:
+Status Code: 200
+API Response Data: {'code': 0, 'data': {'fid': 170240854, 'nickname': 'Kegabutan;', 'kid': 957, 'stove_lv': 46, 'stove_lv_content': 'https://gof-formal-avatar.akamaized.net/img/icon/stove_lv_3.png', 'avatar_image': 'https://gof-formal-avatar.akamaized.net/avatar-dev/2023/07/17/1025.png', 'total_recharge_amount': 0}, 'msg': 'success', 'err_code': ''}
+
+API Response for FID 139353474:
+Status Code: 200
+API Response Data: {'code': 0, 'data': {'fid': 139353474, 'nickname': 'isdobek', 'kid': 976, 'stove_lv': 55, 'stove_lv_content': 'https://gof-formal-avatar.akamaized.net/img/icon/stove_lv_5.png', 'avatar_image': 'https://gof-formal-avatar.akamaized.net/avatar/2024/11/17/qV8O20_1731856237.png', 'total_recharge_amount': 0}, 'msg': 'success', 'err_code': ''}
+
+API Response for FID 141778247:
+Status Code: 200
+API Response Data: {'code': 0, 'data': {'fid': 141778247, 'nickname': 'Zhaf', 'kid': 1058, 'stove_lv': 50, 'stove_lv_content': 'https://gof-formal-avatar.akamaized.net/img/icon/stove_lv_4.png', 'avatar_image': 'https://gof-formal-avatar.akamaized.net/avatar/2024/12/09/wEgQKJ_1733754235.png', 'total_recharge_amount': 0}, 'msg': 'success', 'err_code': ''}
+
+API Response for FID 397288507:
+Status Code: 200
+API Response Data: {'code': 0, 'data': {'fid': 397288507, 'nickname': 'IslandOfTheGods', 'kid': 989, 'stove_lv': 21, 'stove_lv_content': 21, 'avatar_image': 'https://gof-formal-avatar.akamaized.net/avatar-dev/2023/07/17/1001.png', 'total_recharge_amount': 0}, 'msg': 'success', 'err_code': ''}
+
+Final Results:
+Successfully Added: 4
+Failed: 0
+Already Exists: 0
+==================================================
+
+==================================================
+Date: 2025-03-09 14:34:11
+Administrator: sleepyheadninja (ID: 315321312623067138)
+Alliance: IDN (ID: 1)
+FIDs to Process: 137669993
+Total Members to Process: 1
+--------------------------------------------------
+
+API Response for FID 137669993:
+Status Code: 200
+API Response Data: {'code': 0, 'data': {'fid': 137669993, 'nickname': 'Dolphin', 'kid': 925, 'stove_lv': 70, 'stove_lv_content': 'https://gof-formal-avatar.akamaized.net/img/icon/stove_lv_8.png', 'avatar_image': 'https://gof-formal-avatar.akamaized.net/avatar/2025/02/04/ZwzBw8_1738680648.png', 'total_recharge_amount': 0}, 'msg': 'success', 'err_code': ''}
+
+Final Results:
+Successfully Added: 1
+Failed: 0
+Already Exists: 0
+==================================================
+
+==================================================
+Date: 2025-03-09 15:45:21
+Administrator: sleepyheadninja (ID: 315321312623067138)
+Alliance: IDN (ID: 1)
+FIDs to Process: 399619968
+Total Members to Process: 1
+--------------------------------------------------
+
+API Response for FID 399619968:
+Status Code: 200
+API Response Data: {'code': 0, 'data': {'fid': 399619968, 'nickname': 'Juzo', 'kid': 2580, 'stove_lv': 22, 'stove_lv_content': 22, 'avatar_image': 'https://gof-formal-avatar.akamaized.net/avatar-dev/2023/07/17/1003.png', 'total_recharge_amount': 0}, 'msg': 'success', 'err_code': ''}
+
+Final Results:
+Successfully Added: 1
+Failed: 0
+Already Exists: 0
+==================================================
+
+==================================================
+Date: 2025-03-09 15:45:51
+Administrator: sleepyheadninja (ID: 315321312623067138)
+Alliance: IDN (ID: 1)
+FIDs to Process: 179333671
+Total Members to Process: 1
+--------------------------------------------------
+
+API Response for FID 179333671:
+Status Code: 200
+API Response Data: {'code': 0, 'data': {'fid': 179333671, 'nickname': '●DadarGulung●', 'kid': 989, 'stove_lv': 35, 'stove_lv_content': 'https://gof-formal-avatar.akamaized.net/img/icon/stove_lv_1.png', 'avatar_image': 'https://gof-formal-avatar.akamaized.net/avatar/2025/02/20/nNDx44_1740065310.png', 'total_recharge_amount': 0}, 'msg': 'success', 'err_code': ''}
+
+Final Results:
+Successfully Added: 1
+Failed: 0
+Already Exists: 0
+==================================================
+
+==================================================
+Date: 2025-03-11 01:57:36
+Administrator: sleepyheadninja (ID: 315321312623067138)
+Alliance: IDN (ID: 1)
+FIDs to Process: 144830609
+Total Members to Process: 1
+--------------------------------------------------
+
+API Response for FID 144830609:
+Status Code: 200
+API Response Data: {'code': 0, 'data': {'fid': 144830609, 'nickname': 'JackWoltz', 'kid': 989, 'stove_lv': 52, 'stove_lv_content': 'https://gof-formal-avatar.akamaized.net/img/icon/stove_lv_4.png', 'avatar_image': 'https://gof-formal-avatar.akamaized.net/avatar/2024/11/22/pR14QN_1732310809.png', 'total_recharge_amount': 0}, 'msg': 'success', 'err_code': ''}
+WARNING: Member already exists - JackWoltz (FID: 144830609)
+
+Final Results:
+Successfully Added: 0
+Failed: 0
+Already Exists: 1
+==================================================
+
+==================================================
+Date: 2025-03-13 10:12:58
+Administrator: sleepyheadninja (ID: 315321312623067138)
+Alliance: IDN (ID: 1)
+FIDs to Process: 139091224
+Total Members to Process: 1
+--------------------------------------------------
+
+API Response for FID 139091224:
+Status Code: 200
+API Response Data: {'code': 0, 'data': {'fid': 139091224, 'nickname': '㞮\xa0ᴀʀᴛᴜʀɪᴀ\xa0㞮', 'kid': 989, 'stove_lv': 59, 'stove_lv_content': 'https://gof-formal-avatar.akamaized.net/img/icon/stove_lv_5.png', 'avatar_image': 'https://gof-formal-avatar.akamaized.net/avatar/2025/03/10/NE13w2_1741610667.png', 'total_recharge_amount': 0}, 'msg': 'success', 'err_code': ''}
+
+Final Results:
+Successfully Added: 1
+Failed: 0
+Already Exists: 0
+==================================================
+
+==================================================
+Date: 2025-03-14 01:07:50
+Administrator: sleepyheadninja (ID: 315321312623067138)
+Alliance: IDN (ID: 1)
+FIDs to Process: 417502341,415650955
+Total Members to Process: 2
+--------------------------------------------------
+
+API Response for FID 417502341:
+Status Code: 200
+API Response Data: {'code': 0, 'data': {'fid': 417502341, 'nickname': 'Anxious', 'kid': 2666, 'stove_lv': 10, 'stove_lv_content': 10, 'avatar_image': 'https://gof-formal-avatar.akamaized.net/avatar/2025/03/13/n0KA5P_1741865433.png', 'total_recharge_amount': 0}, 'msg': 'success', 'err_code': ''}
+
+API Response for FID 415650955:
+Status Code: 200
+API Response Data: {'code': 0, 'data': {'fid': 415650955, 'nickname': 'Look', 'kid': 2666, 'stove_lv': 9, 'stove_lv_content': 9, 'avatar_image': 'https://gof-formal-avatar.akamaized.net/avatar/2025/03/13/YwgJM2_1741867511.png', 'total_recharge_amount': 0}, 'msg': 'success', 'err_code': ''}
+
+Final Results:
+Successfully Added: 2
+Failed: 0
+Already Exists: 0
+==================================================
+
+==================================================
+Date: 2025-03-18 00:35:14
+Administrator: sleepyheadninja (ID: 315321312623067138)
+Alliance: IDN (ID: 1)
+FIDs to Process: 131194178
+Total Members to Process: 1
+--------------------------------------------------
+
+API Response for FID 131194178:
+Status Code: 200
+API Response Data: {'code': 0, 'data': {'fid': 131194178, 'nickname': 'Hate&Love', 'kid': 899, 'stove_lv': 56, 'stove_lv_content': 'https://gof-formal-avatar.akamaized.net/img/icon/stove_lv_5.png', 'avatar_image': 'https://gof-formal-avatar.akamaized.net/avatar/2025/03/13/19JYJG_1741838548.png', 'total_recharge_amount': 0}, 'msg': 'success', 'err_code': ''}
+
+Final Results:
+Successfully Added: 1
+Failed: 0
+Already Exists: 0
+==================================================
+
+==================================================
+Date: 2025-03-24 01:14:19
+Administrator: sleepyheadninja (ID: 315321312623067138)
+Alliance: IDN (ID: 1)
+FIDs to Process: 145850433
+Total Members to Process: 1
+--------------------------------------------------
+
+API Response for FID 145850433:
+Status Code: 200
+API Response Data: {'code': 0, 'data': {'fid': 145850433, 'nickname': 'ⓉⒶⓂⒾ', 'kid': 946, 'stove_lv': 63, 'stove_lv_content': 'https://gof-formal-avatar.akamaized.net/img/icon/stove_lv_6.png', 'avatar_image': 'https://gof-formal-avatar.akamaized.net/avatar/2025/03/22/GYoNwQ_1742662277.png', 'total_recharge_amount': 0}, 'msg': 'success', 'err_code': ''}
+
+Final Results:
+Successfully Added: 1
+Failed: 0
+Already Exists: 0
+==================================================
+
+==================================================
+Date: 2025-03-24 03:07:07
+Administrator: sleepyheadninja (ID: 315321312623067138)
+Alliance: IDN (ID: 1)
+FIDs to Process: 151512191
+Total Members to Process: 1
+--------------------------------------------------
+
+API Response for FID 151512191:
+Status Code: 200
+API Response Data: {'code': 0, 'data': {'fid': 151512191, 'nickname': 'Kopi\xa0Hangat', 'kid': 1089, 'stove_lv': 55, 'stove_lv_content': 'https://gof-formal-avatar.akamaized.net/img/icon/stove_lv_5.png', 'avatar_image': 'https://gof-formal-avatar.akamaized.net/avatar/2024/12/25/WWWq8E_1735123945.png', 'total_recharge_amount': 0}, 'msg': 'success', 'err_code': ''}
+
+Final Results:
+Successfully Added: 1
+Failed: 0
+Already Exists: 0
+==================================================
+
+==================================================
+Date: 2025-04-02 19:36:42
+Administrator: sleepyheadninja (ID: 315321312623067138)
+Alliance: IDN (ID: 1)
+FIDs to Process: 138419488,145961714
+Total Members to Process: 2
+--------------------------------------------------
+
+API Response for FID 138419488:
+Status Code: 200
+API Response Data: {'code': 0, 'data': {'fid': 138419488, 'nickname': 'SpReo', 'kid': 1066, 'stove_lv': 55, 'stove_lv_content': 'https://gof-formal-avatar.akamaized.net/img/icon/stove_lv_5.png', 'avatar_image': 'https://gof-formal-avatar.akamaized.net/avatar/2025/03/21/m2XvBO_1742515439.png', 'total_recharge_amount': 0}, 'msg': 'success', 'err_code': ''}
+
+API Response for FID 145961714:
+Status Code: 200
+API Response Data: {'code': 0, 'data': {'fid': 145961714, 'nickname': 'ʊƈɦɨɦǟ\xa0ʊɖɨռ', 'kid': 957, 'stove_lv': 58, 'stove_lv_content': 'https://gof-formal-avatar.akamaized.net/img/icon/stove_lv_5.png', 'avatar_image': 'https://gof-formal-avatar.akamaized.net/avatar/2025/01/18/pR3L21_1737212866.png', 'total_recharge_amount': 0}, 'msg': 'success', 'err_code': ''}
+
+Final Results:
+Successfully Added: 2
+Failed: 0
+Already Exists: 0
+==================================================

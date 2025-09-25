@@ -1,0 +1,19 @@
+[2025-09-26 02:16:30] API1 availability check: Status 200
+[2025-09-26 02:16:32] API2 availability check: Status 200
+[2025-09-26 02:16:32] Queue processor started
+[2025-09-26 02:16:32] Queue processor starting...
+[2025-09-26 02:23:36] Operation queued: Manual control check for alliance IDN (Position: 1)
+[2025-09-26 02:23:36] Processing operation: Manual control check for alliance IDN
+[2025-09-26 02:24:03] Operation completed: Manual control check for alliance IDN
+[2025-09-26 02:29:42] API1 availability check: Status 200
+[2025-09-26 02:29:43] API2 availability check: Status 200
+[2025-09-26 02:29:43] Queue processor started
+[2025-09-26 02:29:43] Queue processor starting...
+[2025-09-26 02:41:36] API1 availability check: Status 200
+[2025-09-26 02:41:37] API2 availability check: Status 200
+[2025-09-26 02:41:37] Queue processor started
+[2025-09-26 02:41:37] Queue processor starting...
+[2025-09-26 02:42:33] API1 availability check: Status 200
+[2025-09-26 02:42:34] API2 availability check: Status 200
+[2025-09-26 02:42:34] Queue processor started
+[2025-09-26 02:42:34] Queue processor starting...
