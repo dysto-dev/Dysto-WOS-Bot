@@ -10859,3 +10859,109 @@ GiftOps: periodic_validation_loop running at 2025-09-26 02:42:32
 2025-09-26 02:48:02,207 - gift_ops - INFO - GiftOps: Periodic validation complete. Checked: 7, Invalidated: 0, Still valid: 7
 2025-09-26 02:48:02,208 - gift_ops - INFO - GiftOps: periodic_validation_loop finished at 2025-09-26 02:48:02. Duration: 0:05:29.351559
 
+2025-09-26 03:41:56,384 - gift_ops - INFO - GiftOperations Cog initializing...
+2025-09-26 03:41:56,443 - gift_ops - INFO - GiftOps __init__: OCR is enabled. Initializing ONNX solver...
+2025-09-26 03:41:56,501 - gift_ops - INFO - GiftOps __init__: ONNX solver initialized successfully.
+2025-09-26 03:42:01,133 - gift_ops - INFO - GiftOps Cog: on_ready triggered.
+2025-09-26 03:42:01,133 - gift_ops - INFO - Checking ocr_settings table schema...
+2025-09-26 03:42:01,134 - gift_ops - INFO - ocr_settings table schema is up to date.
+2025-09-26 03:42:01,134 - gift_ops - INFO - Setting up ocr_settings table (ensuring correct schema)...
+2025-09-26 03:42:01,134 - gift_ops - INFO - ocr_settings table checked/created.
+2025-09-26 03:42:01,134 - gift_ops - INFO - Found 1 existing OCR settings row(s). Using the latest.
+2025-09-26 03:42:01,135 - gift_ops - INFO - Captcha solver was already initialized.
+2025-09-26 03:42:01,135 - gift_ops - INFO - Validating gift code channels...
+2025-09-26 03:42:01,135 - gift_ops - INFO - Found 0 gift code channel configurations in DB.
+2025-09-26 03:42:01,135 - gift_ops - INFO - All configured gift code channels appear valid.
+2025-09-26 03:42:01,135 - gift_ops - INFO - Started periodic validation loop (2 hour interval)
+2025-09-26 03:42:01,135 - gift_ops - INFO - GiftOps Cog: on_ready setup finished successfully.
+2025-09-26 03:42:01,152 - gift_ops - INFO - GiftOps: Waiting for bot to be ready before starting periodic_validation_loop...
+2025-09-26 03:42:01,152 - gift_ops - INFO - GiftOps: Bot is ready, periodic_validation_loop will start.
+2025-09-26 03:42:01,153 - gift_ops - INFO - 
+GiftOps: periodic_validation_loop running at 2025-09-26 03:42:01
+2025-09-26 03:42:01,153 - gift_ops - INFO - Running daily cleanup of old invalid gift codes...
+2025-09-26 03:42:01,153 - gift_ops - INFO - No old invalid gift codes found for cleanup
+2025-09-26 03:42:01,153 - gift_ops - INFO - GiftOps: Found 7 codes to validate periodically.
+2025-09-26 03:42:01,155 - gift_ops - INFO - Using alliance member FID for validation: 140877119 (DBS)
+2025-09-26 03:42:01,155 - gift_ops - INFO - GiftOps: Using alliance_member FID 140877119 for periodic validation.
+2025-09-26 03:42:01,155 - gift_ops - INFO - GiftOps: Periodically validating code 'CandyloveWOS' (current status: validated)
+2025-09-26 03:42:01,155 - gift_ops - INFO - CACHE HIT - User 140877119 code 'CandyloveWOS' status: SUCCESS
+2025-09-26 03:42:01,155 - gift_ops - INFO - GiftOps: claim_giftcode_rewards_wos completed for FID 140877119. Status: ERROR, Duration: 0.000s
+2025-09-26 03:42:43,717 - gift_ops - INFO - GiftOps: Periodically validating code 'KenloveWOS' (current status: validated)
+2025-09-26 03:42:43,718 - gift_ops - INFO - CACHE HIT - User 140877119 code 'KenloveWOS' status: SUCCESS
+2025-09-26 03:42:43,718 - gift_ops - INFO - GiftOps: claim_giftcode_rewards_wos completed for FID 140877119. Status: ERROR, Duration: 0.000s
+2025-09-26 03:43:29,637 - gift_ops - INFO - GiftOps: Periodically validating code 'MimiloveWOS' (current status: validated)
+2025-09-26 03:43:29,638 - gift_ops - INFO - CACHE HIT - User 140877119 code 'MimiloveWOS' status: SUCCESS
+2025-09-26 03:43:29,638 - gift_ops - INFO - GiftOps: claim_giftcode_rewards_wos completed for FID 140877119. Status: ERROR, Duration: 0.000s
+2025-09-26 03:44:25,777 - gift_ops - INFO - GiftOps: Periodically validating code 'bonus' (current status: validated)
+2025-09-26 03:44:25,778 - gift_ops - INFO - CACHE HIT - User 140877119 code 'bonus' status: RECEIVED
+2025-09-26 03:44:25,778 - gift_ops - INFO - GiftOps: claim_giftcode_rewards_wos completed for FID 140877119. Status: ERROR, Duration: 0.000s
+2025-09-26 03:45:19,816 - gift_ops - INFO - GiftOps: Periodically validating code 'gogoWOS' (current status: validated)
+2025-09-26 03:45:19,816 - gift_ops - INFO - CACHE HIT - User 140877119 code 'gogoWOS' status: RECEIVED
+2025-09-26 03:45:19,816 - gift_ops - INFO - GiftOps: claim_giftcode_rewards_wos completed for FID 140877119. Status: ERROR, Duration: 0.000s
+2025-09-26 03:46:12,833 - gift_ops - INFO - GiftOps: Periodically validating code 'RedLeaves2025' (current status: validated)
+2025-09-26 03:46:12,834 - gift_ops - INFO - CACHE HIT - User 140877119 code 'RedLeaves2025' status: SUCCESS
+2025-09-26 03:46:12,834 - gift_ops - INFO - GiftOps: claim_giftcode_rewards_wos completed for FID 140877119. Status: ERROR, Duration: 0.000s
+2025-09-26 03:47:04,377 - gift_ops - INFO - GiftOps: Periodically validating code 'welcometotgs25' (current status: validated)
+2025-09-26 03:47:04,377 - gift_ops - INFO - CACHE HIT - User 140877119 code 'welcometotgs25' status: RECEIVED
+2025-09-26 03:47:04,378 - gift_ops - INFO - GiftOps: claim_giftcode_rewards_wos completed for FID 140877119. Status: ERROR, Duration: 0.000s
+2025-09-26 03:47:47,268 - gift_ops - INFO - GiftOps: Periodic validation complete. Checked: 7, Invalidated: 0, Still valid: 7
+2025-09-26 03:47:47,268 - gift_ops - INFO - GiftOps: periodic_validation_loop finished at 2025-09-26 03:47:47. Duration: 0:05:46.115217
+
+2025-09-26 05:42:01,156 - gift_ops - INFO - 
+GiftOps: periodic_validation_loop running at 2025-09-26 05:42:01
+2025-09-26 05:42:01,156 - gift_ops - INFO - GiftOps: Found 7 codes to validate periodically.
+2025-09-26 05:42:01,157 - gift_ops - INFO - Using alliance member FID for validation: 145961714 (×ºƘꪋᵢʈőº×)
+2025-09-26 05:42:01,157 - gift_ops - INFO - GiftOps: Using alliance_member FID 145961714 for periodic validation.
+2025-09-26 05:42:01,157 - gift_ops - INFO - GiftOps: Periodically validating code 'CandyloveWOS' (current status: validated)
+2025-09-26 05:42:01,158 - gift_ops - INFO - CACHE HIT - User 145961714 code 'CandyloveWOS' status: SUCCESS
+2025-09-26 05:42:01,158 - gift_ops - INFO - GiftOps: claim_giftcode_rewards_wos completed for FID 145961714. Status: ERROR, Duration: 0.000s
+2025-09-26 05:42:40,940 - gift_ops - INFO - GiftOps: Periodically validating code 'KenloveWOS' (current status: validated)
+2025-09-26 05:42:40,941 - gift_ops - INFO - CACHE HIT - User 145961714 code 'KenloveWOS' status: SUCCESS
+2025-09-26 05:42:40,941 - gift_ops - INFO - GiftOps: claim_giftcode_rewards_wos completed for FID 145961714. Status: ERROR, Duration: 0.000s
+2025-09-26 05:43:27,524 - gift_ops - INFO - GiftOps: Periodically validating code 'MimiloveWOS' (current status: validated)
+2025-09-26 05:43:27,524 - gift_ops - INFO - CACHE HIT - User 145961714 code 'MimiloveWOS' status: SUCCESS
+2025-09-26 05:43:27,524 - gift_ops - INFO - GiftOps: claim_giftcode_rewards_wos completed for FID 145961714. Status: ERROR, Duration: 0.000s
+2025-09-26 05:44:17,363 - gift_ops - INFO - GiftOps: Periodically validating code 'bonus' (current status: validated)
+2025-09-26 05:44:17,364 - gift_ops - INFO - CACHE HIT - User 145961714 code 'bonus' status: SUCCESS
+2025-09-26 05:44:17,364 - gift_ops - INFO - GiftOps: claim_giftcode_rewards_wos completed for FID 145961714. Status: ERROR, Duration: 0.000s
+2025-09-26 05:45:06,858 - gift_ops - INFO - GiftOps: Periodically validating code 'gogoWOS' (current status: validated)
+2025-09-26 05:45:06,858 - gift_ops - INFO - CACHE HIT - User 145961714 code 'gogoWOS' status: SUCCESS
+2025-09-26 05:45:06,859 - gift_ops - INFO - GiftOps: claim_giftcode_rewards_wos completed for FID 145961714. Status: ERROR, Duration: 0.001s
+2025-09-26 05:45:56,123 - gift_ops - INFO - GiftOps: Periodically validating code 'RedLeaves2025' (current status: validated)
+2025-09-26 05:45:56,124 - gift_ops - INFO - CACHE HIT - User 145961714 code 'RedLeaves2025' status: SUCCESS
+2025-09-26 05:45:56,124 - gift_ops - INFO - GiftOps: claim_giftcode_rewards_wos completed for FID 145961714. Status: ERROR, Duration: 0.001s
+2025-09-26 05:46:50,603 - gift_ops - INFO - GiftOps: Periodically validating code 'welcometotgs25' (current status: validated)
+2025-09-26 05:46:50,604 - gift_ops - INFO - CACHE HIT - User 145961714 code 'welcometotgs25' status: SUCCESS
+2025-09-26 05:46:50,604 - gift_ops - INFO - GiftOps: claim_giftcode_rewards_wos completed for FID 145961714. Status: ERROR, Duration: 0.000s
+2025-09-26 05:47:23,123 - gift_ops - INFO - GiftOps: Periodic validation complete. Checked: 7, Invalidated: 0, Still valid: 7
+2025-09-26 05:47:23,124 - gift_ops - INFO - GiftOps: periodic_validation_loop finished at 2025-09-26 05:47:23. Duration: 0:05:21.967948
+
+2025-09-26 07:42:01,154 - gift_ops - INFO - 
+GiftOps: periodic_validation_loop running at 2025-09-26 07:42:01
+2025-09-26 07:42:01,155 - gift_ops - INFO - GiftOps: Found 7 codes to validate periodically.
+2025-09-26 07:42:01,156 - gift_ops - INFO - Using alliance member FID for validation: 141336039 (Jarezs)
+2025-09-26 07:42:01,156 - gift_ops - INFO - GiftOps: Using alliance_member FID 141336039 for periodic validation.
+2025-09-26 07:42:01,156 - gift_ops - INFO - GiftOps: Periodically validating code 'CandyloveWOS' (current status: validated)
+2025-09-26 07:42:01,156 - gift_ops - INFO - CACHE HIT - User 141336039 code 'CandyloveWOS' status: RECEIVED
+2025-09-26 07:42:01,157 - gift_ops - INFO - GiftOps: claim_giftcode_rewards_wos completed for FID 141336039. Status: ERROR, Duration: 0.000s
+2025-09-26 07:42:37,955 - gift_ops - INFO - GiftOps: Periodically validating code 'KenloveWOS' (current status: validated)
+2025-09-26 07:42:37,955 - gift_ops - INFO - CACHE HIT - User 141336039 code 'KenloveWOS' status: RECEIVED
+2025-09-26 07:42:37,956 - gift_ops - INFO - GiftOps: claim_giftcode_rewards_wos completed for FID 141336039. Status: ERROR, Duration: 0.000s
+2025-09-26 07:43:29,757 - gift_ops - INFO - GiftOps: Periodically validating code 'MimiloveWOS' (current status: validated)
+2025-09-26 07:43:29,758 - gift_ops - INFO - CACHE HIT - User 141336039 code 'MimiloveWOS' status: RECEIVED
+2025-09-26 07:43:29,758 - gift_ops - INFO - GiftOps: claim_giftcode_rewards_wos completed for FID 141336039. Status: ERROR, Duration: 0.000s
+2025-09-26 07:44:14,865 - gift_ops - INFO - GiftOps: Periodically validating code 'bonus' (current status: validated)
+2025-09-26 07:44:14,866 - gift_ops - INFO - CACHE HIT - User 141336039 code 'bonus' status: RECEIVED
+2025-09-26 07:44:14,866 - gift_ops - INFO - GiftOps: claim_giftcode_rewards_wos completed for FID 141336039. Status: ERROR, Duration: 0.000s
+2025-09-26 07:45:12,156 - gift_ops - INFO - GiftOps: Periodically validating code 'gogoWOS' (current status: validated)
+2025-09-26 07:45:12,157 - gift_ops - INFO - CACHE HIT - User 141336039 code 'gogoWOS' status: RECEIVED
+2025-09-26 07:45:12,157 - gift_ops - INFO - GiftOps: claim_giftcode_rewards_wos completed for FID 141336039. Status: ERROR, Duration: 0.000s
+2025-09-26 07:46:09,637 - gift_ops - INFO - GiftOps: Periodically validating code 'RedLeaves2025' (current status: validated)
+2025-09-26 07:46:09,638 - gift_ops - INFO - CACHE HIT - User 141336039 code 'RedLeaves2025' status: RECEIVED
+2025-09-26 07:46:09,638 - gift_ops - INFO - GiftOps: claim_giftcode_rewards_wos completed for FID 141336039. Status: ERROR, Duration: 0.000s
+2025-09-26 07:46:55,735 - gift_ops - INFO - GiftOps: Periodically validating code 'welcometotgs25' (current status: validated)
+2025-09-26 07:46:55,736 - gift_ops - INFO - CACHE HIT - User 141336039 code 'welcometotgs25' status: RECEIVED
+2025-09-26 07:46:55,736 - gift_ops - INFO - GiftOps: claim_giftcode_rewards_wos completed for FID 141336039. Status: ERROR, Duration: 0.001s
+2025-09-26 07:47:48,632 - gift_ops - INFO - GiftOps: Periodic validation complete. Checked: 7, Invalidated: 0, Still valid: 7
+2025-09-26 07:47:48,632 - gift_ops - INFO - GiftOps: periodic_validation_loop finished at 2025-09-26 07:47:48. Duration: 0:05:47.477414
+
