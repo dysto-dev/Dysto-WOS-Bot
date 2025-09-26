@@ -882,8 +882,11 @@ if __name__ == "__main__":
         with open(token_file, "w") as f:
             f.write(bot_token)
     else:
-        with open(token_file, "r") as f:
-            bot_token = f.read().strip()
+        TOKEN = os.getenv("DISCORD_BOT_TOKEN")
+        if not TOKEN:
+    raise ValueError("Error: DISCORD_BOT_TOKEN tidak ditemukan. Pastikan sudah diset di Railway!")
+
+
 
     if not os.path.exists("db"):
         os.makedirs("db")

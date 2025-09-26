@@ -19,3 +19,13 @@ __pycache__/
 
 # logs
 *.log
+
+# Backup files
+backups/*.zip
+
+# Database temp files
+db/*.sqlite-shm
+db/*.sqlite-wal
+
+# Log files
+log/*.txt
